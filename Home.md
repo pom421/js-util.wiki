@@ -13,8 +13,6 @@ Avant de maîtriser les frameworks ou les outils, il me semble juste de mieux co
 
 Aller jusqu'au bout de la compréhension. Aller lentement, mais à la fin, je dois sentir dans mon corps que j'ai compris, c'est à dire j'ai compris ce qui est écrit, j'ai écrit pourquoi (l'intention) et je saurais l'expliquer à quelqu'un d'autre. L'idéal serait que j'ai tellement bien compris que je suis capable de réutiliser ce que je viens de comprendre pour mes propres besoins.
 
-
-
 ## Quand je lis du code
 
 - souffle, respire. C'est normal que ça fasse peur car ce n'est pas trivial. Et même si ça l'est pour certains, tu n'es pas en compétition avec eux.
@@ -27,9 +25,22 @@ Aller jusqu'au bout de la compréhension. Aller lentement, mais à la fin, je do
 
 ## Choses à maîtriser
 
-- falsy/true values
+- types: number (contenant 3 valeurs spéciales: Infinity, -Infinity, NaN), string, boolean, function, object, undefined, null
+- déclaration de fonction vs expression de fonction
+- portée: globale, de fonction, de bloc 
+- hoisted: les déclarations (variable ou fonction) sont hissées en haut de leur portée, les initialisations ne le sont pas par contre
+- value/reference: les types primitifs seuls sont envoyés par valeur
+- falsy/true values: false, "", 0, NaN, undefined, null == false
 - les 4 appels de fonction: comme une fonction, comme une méthode, comme un constructeur, par call/apply
 - gestion du this: par call/apply/bind, dans le cas d'un évènement du DOM
-- concepts fonctionnels: bind, call, apply. currying.
+- concepts fonctionnels: bind, call, apply. currying. closure.
+- API
+    - méthodes String: join. substring. slice. split.
+    - méthodes Array: 
+        - immutable: join. fill. indexOf. keys. reverse. sort. slice. from.
+        - mutable: splice. push. pop. shift. unshift
+        - fonctionnel style: forEach. map. reduce. filter. sort. every. some
 - concepts asynchrones: callback, promises, generator
 - exports/module
+- prototype: chaine. clone/assign
+- debug: JSON.stringify. debugger.
