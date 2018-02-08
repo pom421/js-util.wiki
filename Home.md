@@ -25,15 +25,23 @@ Aller jusqu'au bout de la compréhension. Aller lentement, mais à la fin, je do
 
 ## Choses à maîtriser
 
-- types: number (contenant 3 valeurs spéciales: Infinity, -Infinity, NaN), string, boolean, function, object, undefined, null
+> Références  
+https://codeburst.io/10-javascript-concepts-you-need-to-know-for-interviews-136df65ecce  
+https://www.toptal.com/javascript/interview-questions
+https://www.techrepublic.com/blog/software-engineer/javascript-interview-questions-and-answers/
+
+- 7 types: number (contenant 3 valeurs spéciales: Infinity, -Infinity, NaN), string, boolean, function, object, undefined, null
+- 6 falsy values: false, "", 0, NaN, undefined, null
 - déclaration de fonction vs expression de fonction
 - portée: globale, de fonction, de bloc 
 - hoisted: les déclarations (variable ou fonction) sont hissées en haut de leur portée, les initialisations ne le sont pas par contre
 - value/reference: les types primitifs seuls sont envoyés par valeur
-- falsy/true values: false, "", 0, NaN, undefined, null == false
+
 - les 4 appels de fonction: comme une fonction, comme une méthode, comme un constructeur, par call/apply
 - gestion du this: par call/apply/bind, dans le cas d'un évènement du DOM
-- concepts fonctionnels: bind, call, apply. currying. closure.
+- new et constructeur
+- arguments de fonction
+- concepts fonctionnels: bind, call, apply. currying. closure (permet private data, memoization, génération de fonction dynamique?).
 - API
     - méthodes String: join. substring. slice. split.
     - méthodes Array: 
@@ -44,3 +52,5 @@ Aller jusqu'au bout de la compréhension. Aller lentement, mais à la fin, je do
 - exports/module
 - prototype: chaine. clone/assign
 - debug: JSON.stringify. debugger.
+- try catch error
+- timer
