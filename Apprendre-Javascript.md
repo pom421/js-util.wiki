@@ -46,6 +46,7 @@ https://www.techrepublic.com/blog/software-engineer/javascript-interview-questio
         - immutable: join. fill. indexOf. keys. reverse. sort. slice. from.
         - mutable: splice. push. pop. shift. unshift
         - fonctionnel style: forEach. map. reduce. filter. sort. every. some
+    - regex: test. match.
 - concepts asynchrones: callback, promises, generator
 - exports/module
 - prototype: chaine. clone/assign
