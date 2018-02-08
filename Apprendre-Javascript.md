@@ -1,5 +1,3 @@
-Apprendre Javascript
-====================
 
 Avant de maîtriser les frameworks ou les outils, il me semble juste de mieux comprendre JS, au niveau de sa syntaxe, de sa philosophie, condition sine qua non pour que les progrès ne soient pas superficiels.
 
