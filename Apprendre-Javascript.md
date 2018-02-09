@@ -28,7 +28,7 @@ https://codeburst.io/10-javascript-concepts-you-need-to-know-for-interviews-136d
 https://www.toptal.com/javascript/interview-questions
 https://www.techrepublic.com/blog/software-engineer/javascript-interview-questions-and-answers/
 
-- 7 types: number (contenant 3 valeurs spéciales: Infinity, -Infinity, NaN), string, boolean, function, object, undefined, null
+- 8 types: number (contenant 3 valeurs spéciales: Infinity, -Infinity, NaN), string, boolean, function, object, undefined, null, Symb
 - 6 falsy values: false, "", 0, NaN, undefined, null
 - déclaration de fonction vs expression de fonction
 - portée: globale, de fonction, de bloc 
