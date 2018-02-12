@@ -30,8 +30,9 @@ https://www.techrepublic.com/blog/software-engineer/javascript-interview-questio
 
 - 8 types: number (contenant 3 valeurs spéciales: Infinity, -Infinity, NaN), string, boolean, function, object, undefined, null, Symb
 - 6 falsy values: false, "", 0, NaN, undefined, null
-- déclaration de fonction vs expression de fonction
-- portée: globale, de fonction, de bloc 
+-  [déclaration de fonction vs. expression de fonction](http://kangax.github.io/nfe/) : une fonction sans nom est forcément une expression
+- portée: globale, de fonction, de bloc
+- environnement lexical (statique = à la C / contexte de compilation) ou dynamique (à la LISP / contexte d'exécution)
 - hoisted: les déclarations (variable ou fonction) sont hissées en haut de leur portée, les initialisations ne le sont pas par contre
 - value/reference: les types primitifs seuls sont envoyés par valeur
 
