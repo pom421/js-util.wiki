@@ -37,7 +37,7 @@ https://www.techrepublic.com/blog/software-engineer/javascript-interview-questio
   - portée: globale, de fonction, de bloc
   - environnement (ou contexte) lexical (statique = à la C / contexte de compilation) ou dynamique (à la LISP / contexte d'exécution)
   - spécificité des fonctions fat arrow : this vient du contexte lexical et non pas via le contexte d'exécution, pas d'attribut name (même si Firefox et Chrome en ajoute), pas d'accès à la variable arguments
-  - hoisted: les déclarations (variable ou fonction) sont hissées en haut de leur portée, les initialisations ne le sont pas par contre
+  - hoisted: les déclarations (variable ou fonction) sont hissées en haut de leur portée, les initialisations ne le sont pas par contre. [Quizz](https://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/)
   - gestion du this: par call/apply/bind, dans le cas d'un évènement du DOM
   - new et constructeur
   - arguments de fonction
