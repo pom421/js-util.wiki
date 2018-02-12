@@ -27,19 +27,22 @@ Aller jusqu'au bout de la compréhension. Aller lentement, mais à la fin, je do
 https://codeburst.io/10-javascript-concepts-you-need-to-know-for-interviews-136df65ecce  
 https://www.toptal.com/javascript/interview-questions
 https://www.techrepublic.com/blog/software-engineer/javascript-interview-questions-and-answers/
+[6 ways to declare functions](https://dmitripavlutin.com/6-ways-to-declare-javascript-functions/)
 
 - 8 types: number (contenant 3 valeurs spéciales: Infinity, -Infinity, NaN), string, boolean, function, object, undefined, null, Symb
 - 6 falsy values: false, "", 0, NaN, undefined, null
--  [déclaration de fonction vs. expression de fonction](http://kangax.github.io/nfe/) : une fonction sans nom est forcément une expression
-- portée: globale, de fonction, de bloc
-- environnement lexical (statique = à la C / contexte de compilation) ou dynamique (à la LISP / contexte d'exécution)
-- hoisted: les déclarations (variable ou fonction) sont hissées en haut de leur portée, les initialisations ne le sont pas par contre
-- value/reference: les types primitifs seuls sont envoyés par valeur
+- fonctions
+  -  [déclaration de fonction vs. expression de fonction](http://kangax.github.io/nfe/) : une fonction sans nom est forcément une expression
+  - les 4 appels de fonction: comme une fonction, comme une méthode, comme un constructeur, par call/apply
+  - portée: globale, de fonction, de bloc
+  - environnement (ou contexte) lexical (statique = à la C / contexte de compilation) ou dynamique (à la LISP / contexte d'exécution)
+  - spécificité des fonctions fat arrow : this vient du contexte lexical et non pas via le contexte d'exécution, pas d'attribut name (même si Firefox et Chrome en ajoute), pas d'accès à la variable arguments
+  - hoisted: les déclarations (variable ou fonction) sont hissées en haut de leur portée, les initialisations ne le sont pas par contre
+  - gestion du this: par call/apply/bind, dans le cas d'un évènement du DOM
+  - new et constructeur
+  - arguments de fonction
 
-- les 4 appels de fonction: comme une fonction, comme une méthode, comme un constructeur, par call/apply
-- gestion du this: par call/apply/bind, dans le cas d'un évènement du DOM
-- new et constructeur
-- arguments de fonction
+- value/reference: les types primitifs seuls sont envoyés par valeur
 - concepts fonctionnels: bind, call, apply. currying. closure (permet private data, memoization, génération de fonction dynamique?).
 - API
     - méthodes String: join. substring. slice. split.
